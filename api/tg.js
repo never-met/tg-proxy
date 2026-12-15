@@ -1,5 +1,5 @@
 export default async function handler(req, res) {
-  const path = req.url.replace(/^\/api\/tg/, '');
+  const path = req.query.path || '';
   const host = 'api.' + 'telegram.' + 'org';
   const targetUrl = 'https://' + host + path;
 
